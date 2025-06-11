@@ -1,6 +1,6 @@
-tensorflow-gpu==1.13.1
-cudatookit==10.0.130
-cudnn==7.6.4
+tensorflow-gpu==1.15.0
+cudatookit
+cudnn
 librosa==0.8.0
 mir_eval==0.6
 pretty_midi==0.2.9
